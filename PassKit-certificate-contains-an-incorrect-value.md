@@ -11,3 +11,6 @@ One of the values with the cert must match the pass type identifier value. It's 
 
 When you are generating the CSR for the Pass Kit certificate, if you enter a value into the Common Name field, it seems to get copied across into the pass itself. If this value is no the pass type identifier or left blank, it seems to cause problems. 
 
+## Fix
+
+Generate a new CSR, leaving the common name field blank. I think that will do it.
